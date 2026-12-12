@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "rev": "d539147b",
+  "fallbackBackdrop": "backdrops/other.webp",
+  "providers": [
+    {
+      "id": "spl",
+      "name": "Scottish Premier League",
+      "prefixes": [
+        "SPL:"
+      ],
+      "dropped": [
+        "SPL:"
+      ],
+      "crests": true,
+      "logo": "logos/spl.png",
+      "backdrop": "backdrops/spl.webp",
+      "gradient": [
+        "#123A8F",
+        "#0A1A45"
+      ]
+    },
+    {
+      "id": "skyplus",
+      "name": "Sky Sports+",
+      "prefixes": [
+        "Sky Sports Plus"
+      ],
+      "dropped": [
+        "Sky Sports Plus"
+      ],
+      "crests": false,
+      "logo": "logos/skyplus.png",
+      "backdrop": "backdrops/skyplus.webp",
+      "gradient": [
+        "#0B4BB8",
+        "#C4122F"
+      ]
+    },
+    {
+      "id": "dazn",
+      "name": "DAZN",
+      "prefixes": [
+        "DAZN"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/dazn.png",
+      "backdrop": "backdrops/dazn.webp",
+      "gradient": [
+        "#2A2D33",
+        "#0B0C0E"
+      ]
+    },
+    {
+      "id": "espn",
+      "name": "ESPN+",
+      "prefixes": [
+        "ESPN Plus",
+        "ESPN+"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/espn.png",
+      "backdrop": "backdrops/espn.webp",
+      "gradient": [
+        "#1B1B1D",
+        "#000000"
+      ]
+    },
+    {
+      "id": "tnt",
+      "name": "TNT Sports",
+      "prefixes": [
+        "TNT Sports"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/tnt.png",
+      "backdrop": "backdrops/tnt.webp",
+      "gradient": [
+        "#B8128E",
+        "#173B45"
+      ]
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "prefixes": [
+        "Peacock"
+      ],
+      "dropped": [
+        "Peacock:",
+        "Peacock"
+      ],
+      "crests": false,
+      "logo": "logos/peacock.png",
+      "backdrop": "backdrops/peacock.webp",
+      "gradient": [
+        "#1A1A1A",
+        "#050505"
+      ]
+    },
+    {
+      "id": "hub",
+      "name": "Hub Premier",
+      "prefixes": [
+        "Hub Premier"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/hub.png",
+      "backdrop": "backdrops/hub.webp",
+      "gradient": [
+        "#4A1D8F",
+        "#1B0D3C"
+      ]
+    },
+    {
+      "id": "plplus",
+      "name": "Premier League+",
+      "prefixes": [
+        "Premier League+"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/plplus.png",
+      "backdrop": "backdrops/plplus.webp",
+      "gradient": [
+        "#4B0A53",
+        "#22032A"
+      ]
+    },
+    {
+      "id": "epl",
+      "name": "Premier League",
+      "prefixes": [
+        "EPL"
+      ],
+      "dropped": [
+        "EPL"
+      ],
+      "crests": true,
+      "logo": "logos/epl.png",
+      "backdrop": "backdrops/epl.webp",
+      "gradient": [
+        "#3D195B",
+        "#160926"
+      ]
+    },
+    {
+      "id": "champ",
+      "name": "Championship",
+      "prefixes": [
+        "CHAMP "
+      ],
+      "dropped": [
+        "CHAMP"
+      ],
+      "crests": true,
+      "backdrop": "backdrops/champ.webp",
+      "gradient": [
+        "#7A5C12",
+        "#231A05"
+      ]
+    },
+    {
+      "id": "efl",
+      "name": "EFL",
+      "prefixes": [
+        "EFL:"
+      ],
+      "dropped": [
+        "EFL:"
+      ],
+      "crests": true,
+      "backdrop": "backdrops/efl.webp",
+      "gradient": [
+        "#1E6B47",
+        "#0A2618"
+      ]
+    },
+    {
+      "id": "setanta",
+      "name": "Setanta Sports",
+      "prefixes": [
+        "Setanta"
+      ],
+      "dropped": [
+        "Setanta"
+      ],
+      "crests": false,
+      "logo": "logos/setanta.png",
+      "backdrop": "backdrops/setanta.webp",
+      "gradient": [
+        "#8A6D00",
+        "#2A2000"
+      ]
+    },
+    {
+      "id": "optus",
+      "name": "Optus Sport",
+      "prefixes": [
+        "Optus"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/optus.png",
+      "backdrop": "backdrops/optus.webp",
+      "gradient": [
+        "#00838F",
+        "#002F3A"
+      ]
+    },
+    {
+      "id": "prime",
+      "name": "Prime Video",
+      "prefixes": [
+        "Prime Event",
+        "Prime UK Event"
+      ],
+      "dropped": [
+        "Prime UK",
+        "Prime"
+      ],
+      "crests": false,
+      "logo": "logos/prime.png",
+      "backdrop": "backdrops/prime.webp",
+      "gradient": [
+        "#0A6CF0",
+        "#023A8C"
+      ]
+    },
+    {
+      "id": "f1",
+      "name": "F1 TV",
+      "prefixes": [
+        "F1 TV",
+        "F1-"
+      ],
+      "dropped": [],
+      "crests": false,
+      "logo": "logos/f1.png",
+      "backdrop": "backdrops/f1.webp",
+      "gradient": [
+        "#D30B1C",
+        "#4A0208"
+      ]
+    },
+    {
+      "id": "cymru",
+      "name": "Cymru TV",
+      "prefixes": [
+        "Cymru TV"
+      ],
+      "dropped": [
+        "Cymru TV"
+      ],
+      "crests": false,
+      "logo": "logos/cymru.png",
+      "backdrop": "backdrops/cymru.webp",
+      "gradient": [
+        "#B3122D",
+        "#0D6B3C"
+      ]
+    },
+    {
+      "id": "dirt",
+      "name": "DirtVision",
+      "prefixes": [
+        "DirtVision"
+      ],
+      "dropped": [
+        "DirtVision"
+      ],
+      "crests": false,
+      "logo": "logos/dirt.png",
+      "backdrop": "backdrops/dirt.webp",
+      "gradient": [
+        "#3A2A08",
+        "#0D0A05"
+      ]
+    },
+    {
+      "id": "solid",
+      "name": "Solid Sport",
+      "prefixes": [
+        "Solid Sport"
+      ],
+      "dropped": [
+        "Solid Sport"
+      ],
+      "crests": false,
+      "backdrop": "backdrops/solid.webp",
+      "gradient": [
+        "#33506B",
+        "#101C28"
+      ]
+    }
+  ]
+}
